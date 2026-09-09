@@ -21,10 +21,16 @@ The four M8 batteries below are **part of the attested `v0.1.0-beta.1` candidate
 | Server-Sent Events | [ADR-0023](https://github.com/ther12k/lugas/blob/main/docs/okf/decisions/0023-server-sent-events-helper.md) | `docs/reports/issues/M8-002.md` |
 | Structured logging | [ADR-0024](https://github.com/ther12k/lugas/blob/main/docs/okf/decisions/0024-structured-logging.md) | `docs/reports/issues/M8-003.md` |
 | OpenAPI 3.1 + Scalar | [ADR-0025](https://github.com/ther12k/lugas/blob/main/docs/okf/decisions/0025-openapi-scalar.md) | `docs/reports/issues/M8-004.md` |
+| Drizzle adapter (`lugas/drizzle`) | [ADR-0026](https://github.com/ther12k/lugas/blob/main/docs/okf/decisions/0026-drizzle-integration.md) | `docs/reports/issues/M9-001.md` |
 
-## Planned
+## Planned (owner-directed post-beta.2 sequence, 2026-09-09)
 
-- **Drizzle ORM adapter** — the last planned first-party battery: optional, application-owned Drizzle instance exposed through typed guard/service context; no hidden connections, no implicit migrations; Lugas does not become an ORM framework.
+1. **Cookie primitives + auth interoperability** — explicit cookie helpers; Better Auth as an integration recipe, never a first-party auth system.
+2. **WebSockets** — typed upgrade guards and shutdown semantics on Bun's native WebSockets.
+3. **Production hardening** — secure headers (no invented strict CSP) and health/readiness helpers over the service lifecycle.
+4. **Observability and HTTP primitives** — multipart with bounded consumption, OpenTelemetry hooks (no SDK dependency), compression/ETag, rate-limit *contract* (storage app-owned).
+
+**First-party non-goals (standing):** JWT, password/OAuth/passkey authentication, email, queues, Redis/cron/S3/cache backends, GraphQL, payments, migrations tooling, ORM repository pattern, dependency-injection container. Each battery requires its own issue, ADR, and ODR before implementation.
 
 ## Integration defaults (as shipped)
 

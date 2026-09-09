@@ -25,9 +25,9 @@
 | Server-Sent Events (`sse()` helper) | Available (in attested candidate) |
 | Structured logging (`defineApp({ logging })`) | Available (in attested candidate) |
 | OpenAPI 3.1 + Scalar reference UI (`defineApp({ openapi })`) | Available (in attested candidate) |
-| Drizzle ORM adapter | Planned |
+| Drizzle ORM adapter (`lugas/drizzle`, application-owned instance) | Available on `main` (M9-001) |
 
-The `v0.1.0-beta.1` candidate is attested (regenerated through M8-GATE, source commit `3edaae9` — it now carries the four M8 batteries) but **not yet published** — npm publication is an explicit owner action.
+`lugas@0.1.0-beta.2` is published under npm `beta` (it carries the four M8 batteries and the npm README logo fix); `latest` still points at `0.1.0-beta.1` pending an owner dist-tag action. The Drizzle adapter has landed on `main` and ships in the next release candidate.
 
 ## Start here
 
@@ -36,6 +36,7 @@ The `v0.1.0-beta.1` candidate is attested (regenerated through M8-GATE, source c
 - [[Server-Sent Events]] — streaming `sse()` helper with deterministic cleanup
 - [[Structured Logging]] — sink contract, access logs, request IDs
 - [[OpenAPI and Scalar]] — generated OpenAPI 3.1 + reference UI
+- [[Drizzle]] — application-owned Drizzle instance as a service
 - [[Service Lifecycle]] — `service()`, drain-ordered shutdown, deadline invariant
 - [[Assets and Body Limits]] — public asset serving, body budgets
 - [[Compatibility and Roadmap]] — verified matrix, planned batteries

@@ -9,6 +9,7 @@
 - [[Server-Sent Events]]
 - [[Structured Logging]]
 - [[OpenAPI and Scalar]]
+- [[Drizzle]]
 - [[Service Lifecycle]]
 - [[Assets and Body Limits]]
 
