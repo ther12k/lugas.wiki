@@ -13,7 +13,7 @@ Known beta limitations: server core and CLI are Bun-only (the client is runtime-
 
 ## Feature status
 
-Features marked *post-beta* are on `main` after the `v0.1.0-beta.1` candidate was attested; they ship in the next release candidate. See [[Home]] for the full table.
+The four M8 batteries below are **part of the attested `v0.1.0-beta.1` candidate** (regenerated through M8-GATE on source commit `3edaae9`). See [[Home]] for the full table.
 
 | Battery | ADR | Evidence |
 |---|---|---|
@@ -39,4 +39,4 @@ Features marked *post-beta* are on `main` after the `v0.1.0-beta.1` candidate wa
 
 ## Release status
 
-`v0.1.0-beta.1` is attested (tarball bound to a pinned commit, SHA256SUMS verified in a clean clone) but **publication is an owner-controlled action** and has not happened. A fresh release candidate through the release gate is planned to fold in the post-beta batteries.
+`v0.1.0-beta.1` is attested but **publication is an owner-controlled action** and has not happened. The candidate was regenerated through the M8-GATE release integration on source commit `3edaae9`: package rehearsal 21/21 (79-entry tarball, sha256 `4ffadc34…`, reproducible across runs), release gate 0 blocking failures / 0 alerts (117k static / 97k JSON / 62k validated rps), SHA256SUMS re-verified from a separate clean clone, and the 6-cell compatibility matrix green on the artifact commit. Evidence: [`docs/reports/gates/M8.md`](https://github.com/ther12k/lugas/blob/main/docs/reports/gates/M8.md) and `docs/releases/beta/`.

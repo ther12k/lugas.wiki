@@ -21,13 +21,13 @@
 | Opt-in public asset serving (Linux `dirs`, all-platform `files`) | Available |
 | Body budgets (app default + per-route, server ceiling) | Available |
 | Service lifecycle (init / drain-ordered shutdown) | Available |
-| First-party CORS (`defineApp({ cors })`) | Available on `main` (post-beta) |
-| Server-Sent Events (`sse()` helper) | Available on `main` (post-beta) |
-| Structured logging (`defineApp({ logging })`) | Available on `main` (post-beta) |
-| OpenAPI 3.1 + Scalar reference UI (`defineApp({ openapi })`) | Available on `main` (post-beta) |
+| First-party CORS (`defineApp({ cors })`) | Available (in attested candidate) |
+| Server-Sent Events (`sse()` helper) | Available (in attested candidate) |
+| Structured logging (`defineApp({ logging })`) | Available (in attested candidate) |
+| OpenAPI 3.1 + Scalar reference UI (`defineApp({ openapi })`) | Available (in attested candidate) |
 | Drizzle ORM adapter | Planned |
 
-The `v0.1.0-beta.1` candidate is attested but **not yet published** — npm publication is an explicit owner action. Post-beta features land on `main` first and ship in the next release candidate.
+The `v0.1.0-beta.1` candidate is attested (regenerated through M8-GATE, source commit `3edaae9` — it now carries the four M8 batteries) but **not yet published** — npm publication is an explicit owner action.
 
 ## Start here
 
