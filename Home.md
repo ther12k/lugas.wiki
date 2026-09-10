@@ -25,9 +25,11 @@
 | Server-Sent Events (`sse()` helper) | Available (in attested candidate) |
 | Structured logging (`defineApp({ logging })`) | Available (in attested candidate) |
 | OpenAPI 3.1 + Scalar reference UI (`defineApp({ openapi })`) | Available (in attested candidate) |
-| Drizzle ORM adapter (`lugas/drizzle`, application-owned instance) | Available on `main` (M9-001) |
+| Drizzle ORM adapter (`lugas/drizzle`, application-owned instance) | Attested in the `0.1.0-beta.3` candidate (M9-001) |
 
-`lugas@0.1.0-beta.2` is published under npm `beta` (it carries the four M8 batteries and the npm README logo fix); `latest` still points at `0.1.0-beta.1` pending an owner dist-tag action. The Drizzle adapter has landed on `main` and ships in the next release candidate.
+`lugas@0.1.0-beta.2` is published under npm `beta` (it carries the four M8 batteries and the npm README logo fix); `latest` still points at `0.1.0-beta.1` pending an owner dist-tag action. The `v0.1.0-beta.3` candidate (Drizzle, M9-001) is fully attested (source `f3c72e6`, tarball `11d7033e…`) pending owner publication.
+
+The docs site now carries seven per-topic guides — [routing](https://ther12k.github.io/lugas/routing/), [validation](https://ther12k.github.io/lugas/validation/), [guards](https://ther12k.github.io/lugas/guards/), [responses & errors](https://ther12k.github.io/lugas/responses/), [services & lifecycle](https://ther12k.github.io/lugas/services/), the [typed client](https://ther12k.github.io/lugas/client/), and [testing](https://ther12k.github.io/lugas/testing/) — mirrored from `docs/*.md` on `main`.
 
 ## Start here
 
